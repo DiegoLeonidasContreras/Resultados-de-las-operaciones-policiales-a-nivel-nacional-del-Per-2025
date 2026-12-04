@@ -30,7 +30,7 @@ Identificar patrones en las operaciones policiales de 2025 y priorizar un segmen
 
 ## Cómo ejecutarlo
 
-1. Clona el repositorio y abre `EVALUACION_FINAL_MODULO_IV.R` en RStudio.
+1. Clona el repositorio y abre `Trabajo final R` en RStudio.
 2. Ajusta la ruta en la sección 1 del script:
    ```r
    ruta <- "data/DATASET_Produccion_Policial_2025.csv"
