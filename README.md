@@ -2,7 +2,7 @@ Resultados de las operaciones policiales a nivel nacional (Perú, 2025)
 
 Evaluación final del **Módulo IV – R Studio**. Análisis descriptivo (univariado y bivariado) de la producción policial del MININTER, con un enfoque económico: ¿qué ocurre más?, ¿dónde es más "fácil" capturar? y ¿cuánto rinde un operativo adicional?
 
-**Equipo:** Leonidas Contreras Diego Mael
+**Equipo:** Leonidas Contreras Diego Mael - 
             Quispe Pino Julio Santiago
 
 ## Objetivo
