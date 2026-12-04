@@ -21,7 +21,7 @@ Identificar patrones en las operaciones policiales de 2025 y priorizar un segmen
 ## Estructura del repositorio
 
 ```
-├── EVALUACION_FINAL_MODULO_IV.R      # script completo
+├── Trabajo final R .R      # script completo
 ├── data/
 │   └── DATASET_Produccion_Policial_2025.csv
 ├── graficos/                         # se generan al ejecutar el script
